@@ -1,7 +1,7 @@
 # ⚡ EnableUAC – Source Code
 
 [![Made with ❤️ by pxradise](https://img.shields.io/badge/made%20with-%E2%9D%A4-red?style=for-the-badge)](https://github.com/pxradise)  
-[![Original Release Repository](https://img.shields.io/badge/Original-Release-blue?style=for-the-badge)](https://github.com/pxradise/EnableUAC)  
+[![Original Release Repository](https://img.shields.io/badge/Original-Release-blue?style=for-the-badge)](https://github.com/pxradiso/EnableUAC)  
 [![Platform: Windows 10/11](https://img.shields.io/badge/platform-Windows%2010%2F11-blue?logo=windows&logoColor=white&style=for-the-badge)](#)  
 [![License: MIT](https://img.shields.io/badge/license-MIT-brightgreen?style=for-the-badge)](#)
 
